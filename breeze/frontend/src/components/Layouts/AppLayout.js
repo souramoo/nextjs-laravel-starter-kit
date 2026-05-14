@@ -1,15 +1,10 @@
 import Navigation from '@/components/Layouts/Navigation'
-import Loading from 'react-fullpage-custom-loader'
-import LoaderProps from '@/components/LoaderProps'
-  
+import FullPageLoader from '@/components/FullPageLoader'
+
 const AppLayout = ({ header, auth, children }) => {
 
     if(auth.isLoadingPage) {
-        return (
-            <div>
-                <Loading  {...LoaderProps} />
-            </div>
-        )
+        return <FullPageLoader />
     } else {
         return (
             <div className="min-h-screen bg-gray-100">

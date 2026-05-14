@@ -24,9 +24,7 @@ const Navigation = ({ user }) => {
                         {/* Logo */}
                         <div className="flex-shrink-0 flex items-center">
                             <Link href="/launch">
-                                <a>
-                                    <ApplicationLogo className="block h-10 w-auto fill-current text-gray-600" />
-                                </a>
+                                <ApplicationLogo className="block h-10 w-auto fill-current text-gray-600" />
                             </Link>
                         </div>
 

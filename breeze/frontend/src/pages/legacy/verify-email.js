@@ -16,19 +16,17 @@ const VerifyEmail = () => {
     return (
         <GuestLayout auth={auth}>
             <div className="fixed top-0 right-0 px-6 py-4">
-                <Link href="/">
-                    <a className="ml-4 text-sm text-gray-700 underline">
-                        Back to main page
-                    </a>
+                <Link
+                    href="/"
+                    className="ml-4 text-sm text-gray-700 underline">
+                    Back to main page
                 </Link>
             </div>
 
             <AuthCard
                 logo={
                     <Link href="/">
-                        <a>
-                            <ApplicationLogo className="w-20 h-20 fill-current text-gray-500" />
-                        </a>
+                        <ApplicationLogo className="w-20 h-20 fill-current text-gray-500" />
                     </Link>
                 }>
 

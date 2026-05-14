@@ -47,9 +47,7 @@ const PasswordReset = () => {
             <AuthCard
                 logo={
                     <Link href="/">
-                        <a>
-                            <ApplicationLogo className="w-20 h-20 fill-current text-gray-500" />
-                        </a>
+                        <ApplicationLogo className="w-20 h-20 fill-current text-gray-500" />
                     </Link>
                 }>
 
@@ -110,7 +108,7 @@ const PasswordReset = () => {
                     </div>
 
                     <div className="flex items-center justify-end mt-4">
-                        <Button disabled={submitted}><ClipLoader color={"#ffffff"} loading={submitted} size={15} css={{marginRight: "6px"}} /> Reset Password</Button>
+                        <Button disabled={submitted}><ClipLoader color={"#ffffff"} loading={submitted} size={15} cssOverride={{marginRight: "6px"}} /> Reset Password</Button>
                     </div>
                 </form>
             </AuthCard>
