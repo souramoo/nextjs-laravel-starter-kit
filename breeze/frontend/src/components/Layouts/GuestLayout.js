@@ -1,15 +1,10 @@
 import Head from 'next/head'
-import Loading from 'react-fullpage-custom-loader'
-import LoaderProps from '@/components/LoaderProps'
+import FullPageLoader from '@/components/FullPageLoader'
 
 const GuestLayout = ({ auth, children }) => {
 
     if(auth.isLoadingPage) {
-        return (
-            <div>
-            <Loading  {...LoaderProps} />
-            </div>
-        )
+        return <FullPageLoader />
     } else {
         return (
             <div>

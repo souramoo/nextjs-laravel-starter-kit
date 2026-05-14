@@ -42,18 +42,16 @@ const Login = () => {
     return (
         <GuestLayout auth={auth}>
             <div className="fixed top-0 right-0 px-6 py-4">
-                <Link href="/">
-                    <a className="ml-4 text-sm text-gray-700 underline">
-                        Back to main page
-                    </a>
+                <Link
+                    href="/"
+                    className="ml-4 text-sm text-gray-700 underline">
+                    Back to main page
                 </Link>
             </div>
             <AuthCard
                 logo={
                     <Link href="/">
-                        <a>
-                            <ApplicationLogo className="w-20 h-20 fill-current text-gray-500" />
-                        </a>
+                        <ApplicationLogo className="w-20 h-20 fill-current text-gray-500" />
                     </Link>
                 }>
 
@@ -119,24 +117,24 @@ const Login = () => {
 
                     <div className="flex items-center justify-end mt-4">
                         <Button className="ml-3" disabled={submitted}>
-                            <ClipLoader  color={"#ffffff"} loading={submitted} size={15} css={{marginRight: "6px"}} /> Login
+                            <ClipLoader  color={"#ffffff"} loading={submitted} size={15} cssOverride={{marginRight: "6px"}} /> Login
                         </Button>
                     </div>
 
                     
                     <div className="flex items-center justify-start mt-4">
                         <div className="flex-1 ml-3">
-                            <Link href="/register">
-                                <a className="underline text-sm text-gray-600 hover:text-gray-900">
-                                    Create a new account?
-                                </a>
+                            <Link
+                                href="/register"
+                                className="underline text-sm text-gray-600 hover:text-gray-900">
+                                Create a new account?
                             </Link>
-                        </div>  
+                        </div>
                         <div className="flex-1">
-                            <Link href="/forgot-password">
-                                <a className="underline text-sm text-gray-600 hover:text-gray-900">
-                                    Forgot your password?
-                                </a>
+                            <Link
+                                href="/forgot-password"
+                                className="underline text-sm text-gray-600 hover:text-gray-900">
+                                Forgot your password?
                             </Link>
                         </div>
                     </div>

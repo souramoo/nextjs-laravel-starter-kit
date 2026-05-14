@@ -7,7 +7,7 @@ export const useAuth = ({ middleware } = {}) => {
     const router = useRouter()
     const [isLoadingPage, setIsLoadingPage] = useState(true)
 
-    const { data: user, error, revalidate } = useSWR('/api/user', () =>
+    const { data: user, error, mutate } = useSWR('/api/user', () =>
         axios
             .get('/api/user')
             .then((res) => res.data)
@@ -30,7 +30,7 @@ export const useAuth = ({ middleware } = {}) => {
 
         axios
             .post('/register', props)
-            .then(() => revalidate())
+            .then(() => mutate())
             .catch(error => {
                 if (error.response.status !== 422) throw error
 
@@ -48,7 +48,7 @@ export const useAuth = ({ middleware } = {}) => {
 
         axios
             .post('/login', props)
-            .then(() => revalidate())
+            .then(() => mutate())
             .catch(error => {
                 if (error.response.status !== 422) throw error
 
@@ -105,7 +105,7 @@ export const useAuth = ({ middleware } = {}) => {
         if (! error) {
             await axios.post('/logout')
 
-            revalidate()
+            mutate()
         }
 
         window.location.pathname = '/'
